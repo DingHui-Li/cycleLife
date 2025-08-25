@@ -1,0 +1,7 @@
+
+//去掉文件名中的.example
+export const aiConfig = {
+  baseUrl: 'https://api.siliconflow.cn/v1/chat/completions',
+  model: '',
+  key: ""
+}
